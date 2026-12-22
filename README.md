@@ -1,6 +1,6 @@
-# Proyecto Restaurante
+# Proyecto Restaurante 4
 
-Sitio web inicial de restaurante chileno.
+Sitio web responsive de gastronomía chilena.
 
 ## Objetivo
 
@@ -8,7 +8,7 @@ Proyecto académico de desarrollo web para practicar estructura HTML semántica,
 
 ## Funcionalidades y alcance
 
-Página estática de presentación con secciones de información, menú y contacto/reservas. JavaScript controla las animaciones de aparición, navegación y respuesta visual del formulario; el formulario de demostración no envía datos a un servidor.
+Sitio de restaurante con navegación móvil, secciones informativas, tablas de menú, filtros y controles de interfaz.
 
 ## Tecnologías
 
@@ -19,12 +19,14 @@ Página estática de presentación con secciones de información, menú y contac
 
 ```text
 index.html
-style.css y script.js
+style.css
+promociones.css
+tablas.css y app.js
 ```
 
 ## Ejecución local
 
-Abre index.html directamente o con Live Server. No necesita instalación ni backend.
+Abre index.html con Live Server y prueba menú y filtros en escritorio y móvil.
 
 ## Pruebas manuales recomendadas
 
