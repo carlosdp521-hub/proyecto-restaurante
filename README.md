@@ -1,6 +1,6 @@
-# Proyecto Restaurante
+# Proyecto Restaurante 3
 
-Sitio web inicial de restaurante chileno.
+Sitio web interactivo de restaurante.
 
 ## Objetivo
 
@@ -8,7 +8,7 @@ Proyecto académico de desarrollo web para practicar estructura HTML semántica,
 
 ## Funcionalidades y alcance
 
-Página estática de presentación con secciones de información, menú y contacto/reservas. JavaScript controla las animaciones de aparición, navegación y respuesta visual del formulario; el formulario de demostración no envía datos a un servidor.
+Versión ampliada con secciones de menú, promociones, contenido multimedia y formularios de demostración. Los formularios no deben interpretarse como autenticación ni envío real sin backend.
 
 ## Tecnologías
 
@@ -24,7 +24,7 @@ style.css y script.js
 
 ## Ejecución local
 
-Abre index.html directamente o con Live Server. No necesita instalación ni backend.
+Abre index.html con Live Server. Revisa la consola del navegador para detectar errores JavaScript.
 
 ## Pruebas manuales recomendadas
 
