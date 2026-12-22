@@ -1,47 +1,36 @@
-# Proyecto Restaurante
+# Proyecto Restaurante — Semanas 1 a 8
 
-Sitio web inicial de restaurante chileno.
+Repositorio consolidado de las ocho entregas académicas de desarrollo web. Cada semana conserva sus archivos y recursos dentro de su propia carpeta, mientras que cada rama semana-N contiene la versión independiente de esa entrega.
 
-## Objetivo
+## Estructura de main
 
-Proyecto académico de desarrollo web para practicar estructura HTML semántica, presentación visual y comportamiento del lado del cliente.
+- index.html: página de inicio con acceso a las ocho entregas.
+- semanas/semana-1/ hasta semanas/semana-8/: fuentes, recursos y README de cada semana.
+- .github/workflows/: automatización y validaciones del repositorio.
 
-## Funcionalidades y alcance
+## Ramas
 
-Página estática de presentación con secciones de información, menú y contacto/reservas. JavaScript controla las animaciones de aparición, navegación y respuesta visual del formulario; el formulario de demostración no envía datos a un servidor.
+- semana-1: proyecto de la semana 1.
+- semana-2: proyecto de la semana 2.
+- semana-3: proyecto de la semana 3.
+- semana-4: proyecto de la semana 4.
+- semana-5: proyecto de la semana 5.
+- semana-6: proyecto de la semana 6.
+- semana-7: proyecto de la semana 7.
+- semana-8: proyecto de la semana 8.
+
+## Ejecución
+
+Cada semana es un ejercicio web independiente. Abre el index.html ubicado en la carpeta correspondiente con un navegador o mediante Live Server de Visual Studio Code. Conserva las rutas relativas de CSS, JavaScript, imágenes y audio.
 
 ## Tecnologías
 
-- HTML5
-- CSS3 y JavaScript
+HTML5, CSS3, JavaScript, diseño responsive, Flexbox, CSS Grid y recursos multimedia, según los contenidos de cada entrega.
 
-## Estructura principal
+## Validación
 
-```text
-index.html
-style.css y script.js
-```
+GitHub Actions comprueba la presencia de la página principal y la sintaxis de los archivos JavaScript. Las comprobaciones automáticas no sustituyen las pruebas visuales y funcionales en distintos navegadores y tamaños de pantalla.
 
-## Ejecución local
+## Autoría y alcance
 
-Abre index.html directamente o con Live Server. No necesita instalación ni backend.
-
-## Pruebas manuales recomendadas
-
-- Abrir el sitio en Chrome, Edge y Firefox.
-- Revisar el diseño en escritorio, tablet y smartphone.
-- Comprobar que los enlaces internos y recursos locales carguen correctamente.
-- Revisar la consola del navegador y corregir errores.
-- Probar los controles interactivos con teclado y ratón.
-
-## Accesibilidad y buenas prácticas
-
-- Mantener textos alternativos descriptivos en imágenes informativas.
-- Asociar etiquetas visibles a los campos de formulario.
-- Conservar el idioma del documento en español (`lang="es"`).
-- No publicar datos personales ni credenciales.
-- Los formularios demostrativos no procesan reservas reales si no existe un backend.
-
-## Estado
-
-Proyecto académico de demostración. No representa un sistema de reservas ni una tienda en producción.
+Portafolio académico de Carlos Di Piazza. Los formularios y controles de demostración no deben considerarse servicios de reserva ni procesamiento de datos reales si no existe un backend conectado.
