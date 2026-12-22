@@ -1,6 +1,6 @@
-# Proyecto Restaurante
+# Proyecto Restaurante 7
 
-Sitio web inicial de restaurante chileno.
+Restaurante Sabores de Chile — diseño responsive.
 
 ## Objetivo
 
@@ -8,23 +8,21 @@ Proyecto académico de desarrollo web para practicar estructura HTML semántica,
 
 ## Funcionalidades y alcance
 
-Página estática de presentación con secciones de información, menú y contacto/reservas. JavaScript controla las animaciones de aparición, navegación y respuesta visual del formulario; el formulario de demostración no envía datos a un servidor.
+Propuesta responsive para gastronomía chilena con enfoque Mobile First, CSS Grid y media queries.
 
 ## Tecnologías
 
-- HTML5
-- CSS3 y JavaScript
+- HTML5 y CSS3
 
 ## Estructura principal
 
 ```text
-index.html
-style.css y script.js
+index.html y css/estilos.css
 ```
 
 ## Ejecución local
 
-Abre index.html directamente o con Live Server. No necesita instalación ni backend.
+Abre index.html con Live Server. Prueba los anchos de smartphone, tablet y escritorio.
 
 ## Pruebas manuales recomendadas
 
