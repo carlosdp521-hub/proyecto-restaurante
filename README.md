@@ -1,6 +1,6 @@
-# Proyecto Restaurante
+# Proyecto Restaurante 8
 
-Sitio web inicial de restaurante chileno.
+Restaurante Sabores de Chile — diseño con Flexbox.
 
 ## Objetivo
 
@@ -8,7 +8,7 @@ Proyecto académico de desarrollo web para practicar estructura HTML semántica,
 
 ## Funcionalidades y alcance
 
-Página estática de presentación con secciones de información, menú y contacto/reservas. JavaScript controla las animaciones de aparición, navegación y respuesta visual del formulario; el formulario de demostración no envía datos a un servidor.
+Sitio responsive con menú flexible, galería de platos, sección Plato de la Semana y formulario de reserva de demostración.
 
 ## Tecnologías
 
@@ -19,12 +19,13 @@ Página estática de presentación con secciones de información, menú y contac
 
 ```text
 index.html
-style.css y script.js
+css/style.css
+js/main.js y assets/
 ```
 
 ## Ejecución local
 
-Abre index.html directamente o con Live Server. No necesita instalación ni backend.
+Abre index.html con Live Server. Verifica la navegación y la adaptación a pantallas pequeñas.
 
 ## Pruebas manuales recomendadas
 
