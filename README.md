@@ -1,6 +1,6 @@
-# Proyecto Restaurante
+# Proyecto Restaurante 5
 
-Sitio web inicial de restaurante chileno.
+Maqueta web de restaurante.
 
 ## Objetivo
 
@@ -8,23 +8,21 @@ Proyecto académico de desarrollo web para practicar estructura HTML semántica,
 
 ## Funcionalidades y alcance
 
-Página estática de presentación con secciones de información, menú y contacto/reservas. JavaScript controla las animaciones de aparición, navegación y respuesta visual del formulario; el formulario de demostración no envía datos a un servidor.
+Versión compacta de presentación de restaurante para practicar estructura semántica y estilos de página.
 
 ## Tecnologías
 
-- HTML5
-- CSS3 y JavaScript
+- HTML5 y CSS3
 
 ## Estructura principal
 
 ```text
-index.html
-style.css y script.js
+index.html y estilo.css
 ```
 
 ## Ejecución local
 
-Abre index.html directamente o con Live Server. No necesita instalación ni backend.
+Abre index.html directamente o con Live Server.
 
 ## Pruebas manuales recomendadas
 

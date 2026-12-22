@@ -1,178 +1,229 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Restaurante Sabores de Chile</title>
-  <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Sitio web del restaurante Sabores de Chile con menú, promociones y formularios estilizados con selectores CSS." />
+    <meta name="author" content="Carlos M. Di Piazza F." />
+    <title>Sabores de Chile | Restaurante</title>
+    <link rel="stylesheet" href="estilo.css" />
 </head>
 <body>
+    <header>
+        <nav class="nav">
+            <div class="logo">Sabores de <span>Chile</span></div>
+            <div class="menu">
+                <a href="#inicio">Inicio</a>
+                <a href="#quienes-somos">Quiénes somos</a>
+                <a href="#menu">Menú</a>
+                <a href="#promociones">Promociones</a>
+                <a href="#videos">Videos</a>
+                <a href="#formularios">Formularios</a>
+            </div>
+        </nav>
+    </header>
 
-  <header class="header" id="inicio">
-    <div class="contenedor header-contenido">
-      <div class="logo-badge">🍽️</div>
-      <h1>Restaurante Sabores de Chile</h1>
-      <p><strong>Denominación legal:</strong> Sabores de Chile SpA</p>
-      <p><strong>Dirección:</strong> Av. Providencia 1234, Santiago</p>
-      <p><strong>Especialistas en gastronomía chilena tradicional</strong></p>
-    </div>
-  </header>
+    <main>
+        <section class="hero" id="inicio">
+            <div class="hero-texto">
+                <h1>Tradición chilena en cada plato</h1>
+                <p>
+                    Bienvenido a <strong>Sabores de Chile</strong>, 
+                    un restaurante pensado para rescatar la identidad culinaria nacional a través de preparaciones típicas, 
+                    ingredientes frescos y una experiencia cálida para toda la familia.
+                </p>
+                <div class="botones-hero">
+                    <a class="btn btn-principal" href="#menu">Ver menú</a>
+                    <a class="btn btn-secundario" href="#formularios">Reservar / Registrarse</a>
+                </div>
+            </div>
+            <div class="hero-imagen">
+                <div class="placa">
+                    <div class="placa-contenido">
+                        <h2>Especialidad de la casa</h2>
+                        <p>Pastel de choclo artesanal, empanadas horneadas y postres tradicionales chilenos.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-  <nav class="nav" id="navbar">
-    <div class="contenedor nav-contenido">
-      <a href="#inicio">Inicio</a>
-      <a href="#nosotros">Nosotros</a>
-      <a href="#menu">Menú</a>
-      <a href="#promociones">Promociones</a>
-      <a href="#contacto">Contacto</a>
-    </div>
-  </nav>
+        <section id="quienes-somos">
+            <div class="titulo-seccion">
+                <h2>Quiénes somos</h2>
+                <p>Una propuesta gastronómica orientada a rescatar sabores tradicionales del país con una presentación moderna y cercana.</p>
+            </div>
+            <div class="contenido">
+                <div>
+                    <p>
+                        Sabores de Chile nace con el propósito de promover la cocina típica nacional en Santiago, ofreciendo platos representativos de distintas zonas del país en un ambiente acogedor y familiar.
+                    </p>
+                    <p>
+                        Nuestro equipo trabaja con productos seleccionados, recetas tradicionales y una atención centrada en la calidad del servicio, buscando que cada visita sea una experiencia memorable.
+                    </p>
+                </div>
+                <div class="destacado">
+                    <h3>Misión del restaurante</h3>
+                    <p>
+                        Entregar una experiencia culinaria auténtica, rescatando el patrimonio gastronómico chileno y fortaleciendo el vínculo entre tradición, sabor y cultura.
+                    </p>
+                </div>
+            </div>
+        </section>
 
-  <section class="hero reveal">
-    <div class="overlay">
-      <span class="etiqueta">Cocina chilena tradicional</span>
-      <h2>Sabores auténticos de Chile en un solo lugar</h2>
-      <p>
-        Disfruta platos típicos, especialidades de la casa y promociones pensadas para toda la familia.
-      </p>
-      <div class="hero-botones">
-        <a href="#menu" class="boton">Ver menú</a>
-        <a href="#contacto" class="boton boton-secundario">Reservar</a>
+        <section id="menu">
+            <div class="titulo-seccion">
+                <h2>Menú destacado</h2>
+                <p>Una selección de platos típicos, bebidas tradicionales y postres que representan distintos sabores de la cocina chilena.</p>
+            </div>
+            <div class="grid-menu">
+                <article class="card">
+                    <div class="foto" style="background-image:url('https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1200&q=80');"></div>
+                    <div class="contenido-card">
+                        <h3>Pastel de choclo</h3>
+                        <p>Preparación horneada con pino de carne, pollo, huevo, aceitunas y cubierta de choclo molido.</p>
+                        <span class="precio">$9.990</span>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="foto" style="background-image:url('https://images.unsplash.com/photo-1604908554027-1b05d6d79f9c?auto=format&fit=crop&w=1200&q=80');"></div>
+                    <div class="contenido-card">
+                        <h3>Empanada de pino</h3>
+                        <p>Masa horneada rellena con carne aliñada, cebolla, huevo duro, aceituna y pasas.</p>
+                        <span class="precio">$3.500</span>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="foto" style="background-image:url('https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1200&q=80');"></div>
+                    <div class="contenido-card">
+                        <h3>Ensalada a la chilena</h3>
+                        <p>Tomate, cebolla, cilantro y aliños frescos para acompañar carnes y platos tradicionales.</p>
+                        <span class="precio">$4.990</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+    <section id="promociones">
+      <div class="titulo-seccion">
+        <h2>Promociones vigentes</h2>
+        <p>Ofertas pensadas para compartir en familia y disfrutar lo mejor del menú chileno.</p>
       </div>
-    </div>
-  </section>
-
-  <main class="contenedor">
-
-    <section class="seccion reveal" id="nosotros">
-      <h2>Sobre nosotros</h2>
-      <p>
-        Restaurante Sabores de Chile ofrece una experiencia gastronómica basada en recetas típicas chilenas,
-        rescatando el valor de la cocina tradicional y el servicio cercano.
-      </p>
-      <p>
-        Nuestro compromiso es brindar una atención de calidad, un ambiente acogedor y una propuesta culinaria
-        que represente la identidad gastronómica nacional.
-      </p>
-    </section>
-
-    <section class="seccion reveal" id="menu">
-      <h2>Menú</h2>
-
-      <h3 class="subtitulo platos">🍲 Platos principales</h3>
-      <div class="grid">
+      <div class="grid-promos">
         <article class="card">
-          <h3>Pastel de choclo</h3>
-          <p>Preparación tradicional con pino de carne, pollo, huevo y cubierta de choclo.</p>
-          <span class="precio">$8.500</span>
+          <div class="contenido-card">
+            <h3>Promo Almuerzo Típico</h3>
+            <p>Incluye pastel de choclo, ensalada a la chilena y bebida tradicional.</p>
+            <span class="precio">Válida de lunes a viernes</span>
+          </div>
         </article>
-
         <article class="card">
-          <h3>Cazuela de vacuno</h3>
-          <p>Caldo casero con carne de vacuno, choclo, papa, zapallo y verduras frescas.</p>
-          <span class="precio">$7.000</span>
+          <div class="contenido-card">
+            <h3>Promo Familiar</h3>
+            <p>4 empanadas de pino + 2 postres + 1 jarra de mote con huesillos.</p>
+            <span class="precio">Válida fines de semana</span>
+          </div>
         </article>
-
         <article class="card">
-          <h3>Empanada de pino</h3>
-          <p>Masa horneada rellena con carne, cebolla, huevo, aceituna y pasas.</p>
-          <span class="precio">$2.000</span>
-        </article>
-      </div>
-
-      <h3 class="subtitulo bebidas">🥤 Bebidas</h3>
-      <div class="grid">
-        <article class="card">
-          <h3>Jugo natural</h3>
-          <p>Bebida elaborada con frutas de temporada y servida fría.</p>
-          <span class="precio">$2.500</span>
-        </article>
-
-        <article class="card">
-          <h3>Vino chileno</h3>
-          <p>Selección de vinos nacionales para acompañar tus comidas.</p>
-          <span class="precio">$4.000</span>
-        </article>
-
-        <article class="card">
-          <h3>Bebida gaseosa</h3>
-          <p>Variedad de sabores disponibles para todos los gustos.</p>
-          <span class="precio">$1.500</span>
-        </article>
-      </div>
-
-      <h3 class="subtitulo especialidades">⭐ Especialidades de la casa</h3>
-      <div class="grid">
-        <article class="card">
-          <h3>Curanto en olla</h3>
-          <p>Preparación típica del sur de Chile con mariscos, carnes, longaniza y papas.</p>
-          <span class="precio">$12.000</span>
-        </article>
-
-        <article class="card">
-          <h3>Asado a la chilena</h3>
-          <p>Corte de carne a la parrilla acompañado de ensaladas frescas y papas cocidas.</p>
-          <span class="precio">$10.000</span>
-        </article>
-      </div>
-    </section>
-
-    <section class="seccion reveal" id="promociones">
-      <h2>Promociones especiales</h2>
-      <div class="grid">
-        <article class="card promo">
-          <h3>🎉 Promo 1</h3>
-          <p><strong>2x1 en empanadas</strong></p>
-          <p>Promoción válida para consumo en local.</p>
-          <p><em>Vigencia: hasta el 30 de marzo</em></p>
-        </article>
-
-        <article class="card promo">
-          <h3>💰 Promo 2</h3>
-          <p><strong>Menú completo + bebida por $9.990</strong></p>
-          <p>Disponible de lunes a viernes.</p>
-          <p><em>Vigencia: durante todo el mes</em></p>
-        </article>
-
-        <article class="card promo">
-          <h3>⭐ Promo 3</h3>
-          <p><strong>20% de descuento en especialidades</strong></p>
-          <p>Aplicable solo fines de semana.</p>
-          <p><em>Vigencia: sábados y domingos</em></p>
+          <div class="contenido-card">
+            <h3>Postre Tradicional</h3>
+            <p>Descuento especial en leche asada y mote con huesillos después de las 18:00 hrs.</p>
+            <span class="precio">Sujeto a stock</span>
+          </div>
         </article>
       </div>
     </section>
 
-    <section class="seccion reveal" id="contacto">
-      <h2>Contacto y reservas</h2>
-      <div class="contacto-grid">
-        <div class="contacto-info">
-          <p><strong>Dirección:</strong> Av. Providencia 1234, Santiago</p>
-          <p><strong>Teléfono:</strong> +56 9 1234 5678</p>
-          <p><strong>Correo:</strong> contacto@saboresdechile.cl</p>
-          <p><strong>Horario:</strong> Lunes a domingo, 12:00 a 23:00 hrs.</p>
-        </div>
+    <section id="videos" class="videos">
+      <div class="titulo-seccion">
+        <h2>Videos relacionados</h2>
+        <p>Contenido audiovisual vinculado a la preparación de platos típicos chilenos.</p>
+      </div>
+      <iframe src="https://www.youtube.com/embed/FyL0tD1U4uE" title="Preparación de plato típico chileno" allowfullscreen></iframe>
+    </section>
 
-        <form class="formulario">
-          <input type="text" placeholder="Nombre completo" required />
-          <input type="email" placeholder="Correo electrónico" required />
-          <input type="text" placeholder="Fecha de reserva" />
-          <textarea rows="4" placeholder="Escribe tu solicitud"></textarea>
-          <button type="submit" class="boton">Enviar solicitud</button>
+    <section id="formularios">
+      <div class="titulo-seccion">
+        <h2>Acceso y registro de usuarios</h2>
+        <p>Formularios diseñados con selectores CSS de etiqueta, clase, identificador y atributo, aplicando herencia, cascada y manejo de colisiones.</p>
+      </div>
+      <div class="contenedor-formularios">
+        <form class="formulario" id="form-acceso">
+          <h3>Acceso a la página</h3>
+          <label for="correo">Correo electrónico</label>
+          <input type="email" id="correo" class="input-texto" placeholder="Ingrese su correo" required />
+
+          <label for="clave">Contraseña</label>
+          <input type="password" id="clave" class="input-texto" placeholder="Ingrese su contraseña" required />
+
+          <button type="submit" id="btn-acceso">Ingresar</button>
+          <p class="mensaje" id="mensaje-acceso"></p>
+        </form>
+
+        <form class="formulario" id="form-registro">
+          <h3>Registro de nuevos usuarios</h3>
+          <label for="nombre">Nombre completo</label>
+          <input type="text" id="nombre" class="input-texto" placeholder="Ingrese su nombre" required />
+
+          <label for="email-registro">Correo electrónico</label>
+          <input type="email" id="email-registro" class="input-texto" placeholder="Ingrese su correo" required />
+
+          <label for="tipo-usuario">Tipo de usuario</label>
+          <select id="tipo-usuario" required>
+            <option value="">Seleccione una opción</option>
+            <option>Cliente frecuente</option>
+            <option>Nuevo cliente</option>
+            <option>Empresa / evento</option>
+          </select>
+
+          <label for="comentario">Comentario adicional</label>
+          <textarea id="comentario" rows="4" placeholder="Escriba un comentario o solicitud especial"></textarea>
+
+          <label for="password-registro">Contraseña</label>
+          <input type="password" id="password-registro" class="input-texto" placeholder="Cree una contraseña" required />
+
+          <button type="submit" id="btn-registro">Registrarse</button>
+          <p class="mensaje" id="mensaje-registro"></p>
         </form>
       </div>
     </section>
-
   </main>
 
-  <button id="btnArriba" title="Volver arriba">↑</button>
-
-  <footer class="footer">
-    <div class="contenedor">
-      <p>&copy; 2026 Restaurante Sabores de Chile | Todos los derechos reservados.</p>
-    </div>
+  <footer>
+    <p><strong>Sabores de Chile</strong> | Santiago de Chile</p>
+    <p>Proyecto académico desarrollado para Programación Web I - Semana 5</p>
   </footer>
 
-  <script src="script.js"></script>
+  <script>
+    const formAcceso = document.getElementById('form-acceso');
+    const formRegistro = document.getElementById('form-registro');
+    const mensajeAcceso = document.getElementById('mensaje-acceso');
+    const mensajeRegistro = document.getElementById('mensaje-registro');
+
+    formAcceso.addEventListener('submit', function (e) {
+      e.preventDefault();
+      const correo = document.getElementById('correo').value.trim();
+      if (correo === '') {
+        mensajeAcceso.textContent = 'Debe ingresar un correo válido.';
+        return;
+      }
+      mensajeAcceso.textContent = 'Acceso validado correctamente. Bienvenido a Sabores de Chile.';
+      formAcceso.reset();
+    });
+
+    formRegistro.addEventListener('submit', function (e) {
+      e.preventDefault();
+      const nombre = document.getElementById('nombre').value.trim();
+      const correo = document.getElementById('email-registro').value.trim();
+      const tipo = document.getElementById('tipo-usuario').value;
+
+      if (nombre === '' || correo === '' || tipo === '') {
+        mensajeRegistro.textContent = 'Complete todos los campos obligatorios del registro.';
+        return;
+      }
+
+      mensajeRegistro.textContent = 'Registro realizado con éxito. Gracias por unirse a nuestra comunidad.';
+      formRegistro.reset();
+    });
+  </script>
 </body>
 </html>
