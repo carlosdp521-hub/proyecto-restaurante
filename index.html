@@ -1,178 +1,297 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Restaurante Sabores de Chile</title>
-  <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sabores de Chile</title>
+
+    <style>
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+
+    body {
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: #f4eee0;
+        color: #333;
+        line-height: 1.6;
+    }
+
+    .header {
+        background-color: #8b1e1e;
+        color: white;
+        padding: 40px 20px;
+        margin-bottom: 25px;
+        border-bottom: 6px solid #f2b705;
+        text-align: center;
+    }
+
+    .header h1 {
+        font-size: 42px;
+        margin-bottom: 10px;
+    }
+
+    .header p {
+        font-size: 18px;
+    }
+
+    nav {
+        background-color: #222;
+        padding: 12px;
+        text-align: center;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin: 0 12px;
+        font-weight: bold;
+    }
+
+    nav a:hover {
+        color: #f2b705;
+    }
+
+    .contenedor {
+        width: 90%;
+        max-width: 1100px;
+        margin: auto;
+    }
+
+    .seccion {
+        background-color: #fffaf0;
+        margin: 25px 0;
+        padding: 25px;
+        border: 2px solid #e0c097;
+        border-radius: 12px;
+    }
+
+    h2 {
+        font-size: 28px;
+        color: #8b1e1e;
+        margin-bottom: 12px;
+    }
+
+    p {
+        font-size: 17px;
+        margin-bottom: 10px;
+    }
+
+    .promociones {
+        background-color: #fff3cd;
+        padding: 18px 35px;
+        border-left: 6px solid #f2b705;
+    }
+
+    .promociones li {
+        margin-bottom: 10px;
+        font-weight: bold;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 15px;
+        background-color: white;
+    }
+
+    th {
+        background-color: #8b1e1e;
+        color: white;
+    }
+
+    th, td {
+        border: 1px solid #c9a66b;
+        padding: 12px;
+        text-align: left;
+    }
+
+    tr:nth-child(even) {
+        background-color: #f9ead2;
+    }
+
+    .plato-semana {
+        display: flex;
+        gap: 25px;
+        align-items: center;
+    }
+
+    .imagen-plato {
+        position: relative;
+        width: 45%;
+    }
+
+    .imagen-plato img {
+        width: 100%;
+        height: 280px;
+        object-fit: cover;
+        border: 4px solid #f2b705;
+        border-radius: 14px;
+    }
+
+    .etiqueta {
+        position: absolute;
+        top: 15px;
+        left: 15px;
+        background-color: #8b1e1e;
+        color: white;
+        padding: 8px 14px;
+        border-radius: 20px;
+        font-weight: bold;
+    }
+
+    .footer {
+        background-color: #222;
+        color: white;
+        padding: 25px;
+        margin-top: 30px;
+        text-align: center;
+        border-top: 6px solid #f2b705;
+    }
+
+    @media (max-width: 768px) {
+        .plato-semana {
+            flex-direction: column;
+        }
+
+        .imagen-plato {
+            width: 100%;
+        }
+
+        .header h1 {
+            font-size: 32px;
+        }
+
+        nav a {
+            display: block;
+            margin: 8px 0;
+        }
+    }
+
+    </style>
 </head>
+
 <body>
+    
+    <header class="header">
+        <h1>Sabores de Chile</h1>
+        <p>Restaurante de especialidades de la gastronomía chilena</p>
+    </header>
 
-  <header class="header" id="inicio">
-    <div class="contenedor header-contenido">
-      <div class="logo-badge">🍽️</div>
-      <h1>Restaurante Sabores de Chile</h1>
-      <p><strong>Denominación legal:</strong> Sabores de Chile SpA</p>
-      <p><strong>Dirección:</strong> Av. Providencia 1234, Santiago</p>
-      <p><strong>Especialistas en gastronomía chilena tradicional</strong></p>
-    </div>
-  </header>
+    <nav>
+        <a href="#quienes">Quiénes somos</a>
+        <a href="#menu">Menú</a>
+        <a href="#promociones">Promociones</a>
+        <a href="#plato">Plato de la semana</a>
+    </nav>
 
-  <nav class="nav" id="navbar">
-    <div class="contenedor nav-contenido">
-      <a href="#inicio">Inicio</a>
-      <a href="#nosotros">Nosotros</a>
-      <a href="#menu">Menú</a>
-      <a href="#promociones">Promociones</a>
-      <a href="#contacto">Contacto</a>
-    </div>
-  </nav>
+    <main class="contenedor">
 
-  <section class="hero reveal">
-    <div class="overlay">
-      <span class="etiqueta">Cocina chilena tradicional</span>
-      <h2>Sabores auténticos de Chile en un solo lugar</h2>
-      <p>
-        Disfruta platos típicos, especialidades de la casa y promociones pensadas para toda la familia.
-      </p>
-      <div class="hero-botones">
-        <a href="#menu" class="boton">Ver menú</a>
-        <a href="#contacto" class="boton boton-secundario">Reservar</a>
-      </div>
-    </div>
-  </section>
-
-  <main class="contenedor">
-
-    <section class="seccion reveal" id="nosotros">
-      <h2>Sobre nosotros</h2>
-      <p>
-        Restaurante Sabores de Chile ofrece una experiencia gastronómica basada en recetas típicas chilenas,
-        rescatando el valor de la cocina tradicional y el servicio cercano.
-      </p>
-      <p>
-        Nuestro compromiso es brindar una atención de calidad, un ambiente acogedor y una propuesta culinaria
-        que represente la identidad gastronómica nacional.
-      </p>
+    <section id="quienes" class="seccion">
+        <h2>Quiénes somos</h2>
+        <p>
+        Sabores de Chile es un restaurante ubicado en Santiago, dedicado a rescatar
+        las recetas tradicionales de la gastronomía chilena mediante platos típicos,
+        ingredientes locales y una atención cercana.
+        </p>
     </section>
 
-    <section class="seccion reveal" id="menu">
-      <h2>Menú</h2>
+    <section id="menu" class="seccion">
+        <h2>Menú de platos típicos</h2>
+        <table>
+            <tr>
+                <th>Producto</th>
+                <th>Descripción</th>
+                <th>Precio</th>
+            </tr>
+            <tr>
+                <td>Pastel de choclo</td>
+                <td>Preparación tradicional con carne, pollo, huevo y choclo molido.</td>
+                <td>$9.500</td>
+            </tr>
+            <tr>
+                <td>Cazuela de vacuno</td>
+                <td>Sopa chilena con carne, papas, zapallo, choclo y verduras.</td>
+                <td>$8.900</td>
+            </tr>
+            <tr>
+                <td>Empanada de pino</td>
+                <td>Masa horneada rellena con carne, cebolla, huevo y aceituna.</td>
+                <td>$3.200</td>
+            </tr>
+        </table>
 
-      <h3 class="subtitulo platos">🍲 Platos principales</h3>
-      <div class="grid">
-        <article class="card">
-          <h3>Pastel de choclo</h3>
-          <p>Preparación tradicional con pino de carne, pollo, huevo y cubierta de choclo.</p>
-          <span class="precio">$8.500</span>
-        </article>
+        <h2>Bebidas</h2>
+        <table>
+            <tr>
+                <th>Bebida</th>
+                <th>Tamaño</th>
+                <th>Precio</th>
+            </tr>
+            <tr>
+                <td>Mote con huesillo</td>
+                <td>500 ml</td>
+                <td>$2.800</td>
+            </tr>
+            <tr>
+                <td>Jugo natural</td>
+                <td>400 ml</td>
+                <td>$2.500</td>
+            </tr>
+        </table>
 
-        <article class="card">
-          <h3>Cazuela de vacuno</h3>
-          <p>Caldo casero con carne de vacuno, choclo, papa, zapallo y verduras frescas.</p>
-          <span class="precio">$7.000</span>
-        </article>
-
-        <article class="card">
-          <h3>Empanada de pino</h3>
-          <p>Masa horneada rellena con carne, cebolla, huevo, aceituna y pasas.</p>
-          <span class="precio">$2.000</span>
-        </article>
-      </div>
-
-      <h3 class="subtitulo bebidas">🥤 Bebidas</h3>
-      <div class="grid">
-        <article class="card">
-          <h3>Jugo natural</h3>
-          <p>Bebida elaborada con frutas de temporada y servida fría.</p>
-          <span class="precio">$2.500</span>
-        </article>
-
-        <article class="card">
-          <h3>Vino chileno</h3>
-          <p>Selección de vinos nacionales para acompañar tus comidas.</p>
-          <span class="precio">$4.000</span>
-        </article>
-
-        <article class="card">
-          <h3>Bebida gaseosa</h3>
-          <p>Variedad de sabores disponibles para todos los gustos.</p>
-          <span class="precio">$1.500</span>
-        </article>
-      </div>
-
-      <h3 class="subtitulo especialidades">⭐ Especialidades de la casa</h3>
-      <div class="grid">
-        <article class="card">
-          <h3>Curanto en olla</h3>
-          <p>Preparación típica del sur de Chile con mariscos, carnes, longaniza y papas.</p>
-          <span class="precio">$12.000</span>
-        </article>
-
-        <article class="card">
-          <h3>Asado a la chilena</h3>
-          <p>Corte de carne a la parrilla acompañado de ensaladas frescas y papas cocidas.</p>
-          <span class="precio">$10.000</span>
-        </article>
-      </div>
+        <h2>Postres</h2>
+        <table>
+            <tr>
+                <th>Postre</th>
+                <th>Descripción</th>
+                <th>Precio</th>
+            </tr>
+            <tr>
+                <td>Leche asada</td>
+                <td>Postre casero tradicional con caramelo.</td>
+                <td>$3.500</td>
+            </tr>
+            <tr>
+                <td>Pie de limón</td>
+                <td>Postre frío con crema de limón y merengue.</td>
+                <td>$3.800</td>
+            </tr>
+        </table>
     </section>
 
-    <section class="seccion reveal" id="promociones">
-      <h2>Promociones especiales</h2>
-      <div class="grid">
-        <article class="card promo">
-          <h3>🎉 Promo 1</h3>
-          <p><strong>2x1 en empanadas</strong></p>
-          <p>Promoción válida para consumo en local.</p>
-          <p><em>Vigencia: hasta el 30 de marzo</em></p>
-        </article>
-
-        <article class="card promo">
-          <h3>💰 Promo 2</h3>
-          <p><strong>Menú completo + bebida por $9.990</strong></p>
-          <p>Disponible de lunes a viernes.</p>
-          <p><em>Vigencia: durante todo el mes</em></p>
-        </article>
-
-        <article class="card promo">
-          <h3>⭐ Promo 3</h3>
-          <p><strong>20% de descuento en especialidades</strong></p>
-          <p>Aplicable solo fines de semana.</p>
-          <p><em>Vigencia: sábados y domingos</em></p>
-        </article>
-      </div>
+    <section id="promociones" class="seccion">
+        <h2>Promociones especiales</h2>
+        <ul class="promociones">
+            <li>Menú familiar chileno con 15% de descuento de lunes a jueves.</li>
+            <li>Empanadas 2x1 todos los viernes desde las 18:00 horas.</li>
+            <li>Postre gratis por compras superiores a $25.000.</li>
+        </ul>
     </section>
 
-    <section class="seccion reveal" id="contacto">
-      <h2>Contacto y reservas</h2>
-      <div class="contacto-grid">
-        <div class="contacto-info">
-          <p><strong>Dirección:</strong> Av. Providencia 1234, Santiago</p>
-          <p><strong>Teléfono:</strong> +56 9 1234 5678</p>
-          <p><strong>Correo:</strong> contacto@saboresdechile.cl</p>
-          <p><strong>Horario:</strong> Lunes a domingo, 12:00 a 23:00 hrs.</p>
+    <section id="plato" class="seccion plato-semana">
+        <div class="imagen-plato">
+            <img src="assets/pastel-choclo.png" alt="Pastel de choclo chileno">
+            <span class="etiqueta">Plato destacado</span>
         </div>
 
-        <form class="formulario">
-          <input type="text" placeholder="Nombre completo" required />
-          <input type="email" placeholder="Correo electrónico" required />
-          <input type="text" placeholder="Fecha de reserva" />
-          <textarea rows="4" placeholder="Escribe tu solicitud"></textarea>
-          <button type="submit" class="boton">Enviar solicitud</button>
-        </form>
-      </div>
+        <div>
+            <h2>Plato de la semana</h2>
+            <p>
+            El pastel de choclo es el plato destacado de la semana. Su presentación
+            fue ajustada mediante dimensionamiento de imagen, bordes, márgenes y
+            posicionamiento absoluto para destacar visualmente la etiqueta informativa.
+            </p>
+        </div>
     </section>
 
-  </main>
+    </main>
 
-  <button id="btnArriba" title="Volver arriba">↑</button>
+    <footer class="footer">
+        <p>&copy; 2026 Sabores de Chile. Todos los derechos reservados.</p>
+    </footer>
 
-  <footer class="footer">
-    <div class="contenedor">
-      <p>&copy; 2026 Restaurante Sabores de Chile | Todos los derechos reservados.</p>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
 </body>
 </html>
