@@ -1,6 +1,6 @@
-# Proyecto Restaurante
+# Proyecto Restaurante 2
 
-Sitio web inicial de restaurante chileno.
+Sitio web de restaurante con contenido multimedia.
 
 ## Objetivo
 
@@ -8,23 +8,26 @@ Proyecto académico de desarrollo web para practicar estructura HTML semántica,
 
 ## Funcionalidades y alcance
 
-Página estática de presentación con secciones de información, menú y contacto/reservas. JavaScript controla las animaciones de aparición, navegación y respuesta visual del formulario; el formulario de demostración no envía datos a un servidor.
+Sitio de gastronomía chilena con navegación adaptable, contenido de platos y recurso de audio para el pastel de choclo.
 
 ## Tecnologías
 
 - HTML5
-- CSS3 y JavaScript
+- CSS3
+- JavaScript y audio
 
 ## Estructura principal
 
 ```text
 index.html
-style.css y script.js
+css/style.css
+js/script.js
+img/ y audio/
 ```
 
 ## Ejecución local
 
-Abre index.html directamente o con Live Server. No necesita instalación ni backend.
+Abre index.html con Live Server. El audio se carga desde audio/pastel-choclo.mp3. Requiere conexión a internet para la tipografía externa.
 
 ## Pruebas manuales recomendadas
 
